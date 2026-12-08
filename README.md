@@ -30,7 +30,7 @@ A public transport journey planner for Gdańsk that also tells you when to leave
 </td>
 </tr>
 <tr>
-<td width="300" valign="top" align="center"><a href="https://github.com/jpajak479/MonitorTarczycy"><img src="https://raw.githubusercontent.com/jpajak479/MonitorTarczycy/main/docs/screeny/03_kalendarz.png" width="105" alt="Monitor tarczycy: month calendar with sample entries"></a></td>
+<td width="300" valign="top" align="center"><a href="https://github.com/jpajak479/MonitorTarczycy"><img src="https://raw.githubusercontent.com/jpajak479/MonitorTarczycy/main/docs/screeny/03_kalendarz.png" width="132" alt="Monitor tarczycy: month calendar with sample entries, dark mode"></a> <a href="https://github.com/jpajak479/MonitorTarczycy"><img src="https://raw.githubusercontent.com/jpajak479/MonitorTarczycy/main/docs/screeny/05_jasny.png" width="132" alt="Monitor tarczycy: month calendar with sample entries, light mode"></a></td>
 <td valign="top">
 
 ### [Monitor tarczycy](https://github.com/jpajak479/MonitorTarczycy)
