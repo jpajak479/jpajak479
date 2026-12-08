@@ -1,23 +1,33 @@
-# Cześć, tu Jan Pająk
+# Hi, I'm Jan
 
-Tworzę aplikacje webowe i mobilne. Poniżej projekty, które można obejrzeć i uruchomić.
+I like building software that solves a concrete problem. So far that has meant web and mobile apps, plus a fair amount
+of experimenting to learn how the whole process works, from the first idea to deployment.
 
-## Projekty
+## Featured projects
 
 ### [GoGdańsk](https://github.com/jpajak479/gogdansk)
-Planer podróży komunikacją miejską ZTM Gdańsk: warianty z przesiadkami i podpowiedź, kiedy wyjść.
-Własna implementacja algorytmu RAPTOR, dane na żywo z API ZTM, mapa.
-**Python · FastAPI · SQLite · React · TypeScript** | [działająca wersja](https://jpvibes.pl/gogdansk/)
+A public transport journey planner for Gdańsk, with my own implementation of the RAPTOR routing algorithm, live data
+from the city transit authority (ZTM) and an interactive map. The interface is in Polish.
+
+`Python` `FastAPI` `React` `TypeScript` `SQLite` · [Live app](https://jpvibes.pl/gogdansk/)
+
+<a href="https://github.com/jpajak479/gogdansk"><img src="https://raw.githubusercontent.com/jpajak479/gogdansk/main/docs/screenshot.jpg" width="600" alt="GoGdańsk: map of Gdańsk with the journey planner panel"></a>
 
 ### [Monitor tarczycy](https://github.com/jpajak479/MonitorTarczycy)
-Aplikacja na Androida do odhaczania codziennej dawki leku: widżet na pulpit, kalendarz i raport PDF.
-Działa bez konta i bez internetu.
-**Kotlin · Android** | [poradnik](https://jpvibes.pl/monitortarczycy/)
+An Android app for ticking off a daily medication dose from a home screen widget. No account and no internet access;
+entries are stored on the device. The interface is in Polish.
 
-## Technologie
-Python, TypeScript, Kotlin, FastAPI, React, SQLite, Docker, Linux
+`Kotlin` `Android` · [Tutorial (in Polish)](https://jpvibes.pl/monitortarczycy/)
 
-## Więcej
-Strona: [jpvibes.pl](https://jpvibes.pl)
+<a href="https://github.com/jpajak479/MonitorTarczycy"><img src="https://raw.githubusercontent.com/jpajak479/MonitorTarczycy/main/docs/screeny/03_kalendarz.png" width="220" alt="Monitor tarczycy: month calendar with sample entries"></a>
 
-W projektach pracuję z narzędziami AI; sposób pracy i weryfikacji opisuję w repozytoriach.
+## Technologies I've used in these projects
+- **Languages:** Python, TypeScript, Kotlin
+- **Frameworks and tools:** FastAPI, React, SQLite, Docker, Linux
+
+## How I work
+I use AI tools in my development workflow, particularly for analysis, implementation and testing. I review and verify
+the results instead of treating generated output as automatically correct.
+
+## More
+[jpvibes.pl](https://jpvibes.pl)
