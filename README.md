@@ -21,7 +21,7 @@ A public transport journey planner for Gdańsk that also tells you when to leave
 - Saved routes with personal rules, walking along real streets from OpenStreetMap.
 - 1000+ backend tests (99% coverage) and CI on GitHub Actions. The interface is in Polish.
 
-[Repository](https://github.com/jpajak479/gogdansk) · [Live version](https://jpvibes.pl/gogdansk/) · [Description in English](https://github.com/jpajak479/gogdansk/blob/main/README.en.md)
+[Repository](https://github.com/jpajak479/gogdansk) · [Live version](https://jpajak479.pl/gogdansk/) · [Description in English](https://github.com/jpajak479/gogdansk/blob/main/README.en.md)
 </details>
 
 <br clear="left">
