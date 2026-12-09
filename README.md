@@ -42,7 +42,7 @@ An Android app for ticking off a daily medication dose from a home screen widget
 - No account and no internet permission; entries are stored on the phone.
 - Plain Android views, APK of about 2.7 MB. The interface is in Polish.
 
-[Repository](https://github.com/jpajak479/MonitorTarczycy) · [Animated tutorial](https://github.com/jpajak479/MonitorTarczycy/blob/main/README.en.md#tutorial) · [Download APK](https://github.com/jpajak479/MonitorTarczycy/blob/main/monitor-tarczycy.apk)
+[Repository](https://github.com/jpajak479/MonitorTarczycy) · [Animated tutorial](https://github.com/jpajak479/MonitorTarczycy/blob/main/README.en.md#tutorial) · [Interactive tutorial](https://jpajak479.pl/monitortarczycy/) · [Download APK](https://github.com/jpajak479/MonitorTarczycy/blob/main/monitor-tarczycy.apk)
 </details>
 
 <br clear="left">
